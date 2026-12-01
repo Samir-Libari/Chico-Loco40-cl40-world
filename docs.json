@@ -28,7 +28,51 @@
         "group": "Labels",
         "pages": [
           "labels/cl40-world",
-          "labels/wr-beats"
+          "labels/wr-beats",
+          {
+            "group": "WR Beats Music Production",
+            "pages": []
+          },
+          {
+            "group": "WR Beats Music Publishing",
+            "pages": []
+          },
+          {
+            "group": "Performing Rights Organization WR Beats",
+            "pages": []
+          },
+          {
+            "group": "CL40 World Portal",
+            "pages": []
+          },
+          {
+            "group": "CL40 World Labs",
+            "pages": []
+          },
+          {
+            "group": "CL40 World Sinisters",
+            "pages": []
+          },
+          {
+            "group": "CL40 World Department",
+            "pages": []
+          },
+          {
+            "group": "CL40 World 7G App MA 6",
+            "pages": []
+          },
+          {
+            "group": "CL40 World Magazine",
+            "pages": []
+          },
+          {
+            "group": "CL40 World News:",
+            "pages": []
+          },
+          {
+            "group": "CL40 World ArtVirial",
+            "pages": []
+          }
         ]
       },
       {
